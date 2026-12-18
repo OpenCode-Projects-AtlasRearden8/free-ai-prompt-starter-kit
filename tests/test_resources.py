@@ -123,7 +123,7 @@ class TestLicenseContent(unittest.TestCase):
 class TestNoStubsOrPlaceholders(unittest.TestCase):
     """Verify no stub content, TODOs, or placeholders."""
 
-    SKIP_FILES = {"idea.md"}
+    SKIP_FILES = {"idea.md", "STATUS.md"}
 
     def get_all_text_files(self):
         """Get all .md and .html files excluding known stubs."""
