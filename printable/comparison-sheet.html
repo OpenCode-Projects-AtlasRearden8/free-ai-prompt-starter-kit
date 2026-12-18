@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Pattern Comparison Sheet</title>
+    <style>
+        :root {
+            --bg: #f8f9fa;
+            --text: #212529;
+            --muted: #6c757d;
+            --accent: #3b82f6;
+            --card: #ffffff;
+            --border: #e5e7eb;
+        }
+        * { box-sizing: border-box; }
+        body { font: 14px system-ui, sans-serif; margin: 0; padding: 2rem; background: var(--bg); color: var(--text); }
+        @media print { body { background: white; margin: 0; padding: 0; } }
+        h1 { text-align: center; margin-bottom: 1.5rem; }
+        .combo-grid { display: grid; gap: 1rem; }
+        @media (min-width: 480px) { .combo-grid { grid-template-columns: 1fr 1fr; } }
+        @media (min-width: 768px) { .combo-grid { grid-template-columns: 1fr 1fr 1fr; } }
+        @media (min-width: 1024px) { .combo-grid { grid-template-columns: 1fr 1fr 1fr 1fr; } }
+        .card { border: 1px solid var(--border); border-radius: 6px; padding: 1rem; background: var(--card); }
+        .card h3 { margin: 0 0 0.5rem; font-size: 1rem; font-weight: 600; }
+        .pattern-table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+        .pattern-table th, .pattern-table td { border: 1px solid var(--border); padding: 0.5rem; font-size: 0.85rem; }
+        .pattern-table th { background: #f3f4f6; }
+        .footer { margin-top: 2rem; text-align: center; font-size: 0.75rem; color: var(--muted); }
+    </style>
+</head>
+<body>
+    <h1>Prompt Pattern Comparison Sheet</h1>
+
+    <div class="combo-grid">
+        <!-- Pattern Table -->
+        <div class="card">
+            <h3>Pattern Decision Table</h3>
+            <table class="pattern-table">
+                <thead>
+                    <tr>
+                        <th>Pattern</th>
+                        <th>When to Use</th>
+                        <th>Key Syntax</th>
+                        <th>Best For</th>
+                        <th>Avoid When</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Role Prompting</td><td>Need specific expertise/tone</td><td>"You are a [ROLE]...</td><td>Consistent voice</td><td>Quick one-off</td></tr>
+                    <tr><td>Context Framing</td><td>Model needs background</td><td>"Context: [BG]"</td><td>Complex tasks</td><td>Simple Q&A</td></tr>
+                    <tr><td>Output Formatting</td><td>Need structured output</td><td>"Return JSON with keys"</td><td>API responses</td><td>Creative writing</td></tr>
+                    <tr><td>Constraint Setting</td><td>Boundaries needed</td><td>"Under 100 words"</td><td>Compliance, length</td><td>Open-ended</td></tr>
+                    <tr><td>Step-by-Step</td><td>Multi-stage reasoning</td><td>"1. ... 2. ... 3."</td><td>Complex logic</td><td>Simple lookups</td></tr>
+                    <tr><td>Few-Shot</td><td>Pattern consistency</td><td>"Example 1: ... Example 2"</td><td>Classification</td><td>Creative tasks</td></tr>
+                    <tr><td>Chain-of-Thought</td><td>Accuracy over speed</td><td>"Think step by step"</td><td>Math, logic, debugging</td><td>Time-critical</td></tr>
+                    <tr><td>Delimiters</td><td>Prevent confusion</td><td>"### INPUT ### ... ### OUTPUT"</td><td>Mixed content</td><td>Short clear prompts</td></tr>
+                    <tr><td>Self-Consistency</td><td>Critical accuracy</td><td>"Run 3x, majority vote"</td><td>Medical, financial</td><td>Low-stakes</td></tr>
+                    <tr><td>Least-to-Most</td><td>Hard problems</td><td>"Break into sub-problems"</td><td>Complex reasoning</td><td>Simple tasks</td></tr>
+                    <tr><td>Negative Constraints</td><td>Prevent bad outputs</td><td>"Do not use jargon"</td><td>Safety, compliance</td><td>Creative gen</td></tr>
+                    <tr><td>Meta-Prompting</td><td>Prompt improvement</td><td>"Improve this prompt"</td><td>Prompt workflows</td><td>Direct task exec</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Decision Flowchart -->
+        <div class="card">
+            <h3>Decision Flowchart</h3>
+            <p><strong>START: What do you need?</strong></p>
+            <ul>
+                <li>Specific expert voice? → ROLE PROMPTING</li>
+                <li>Exact output format? → OUTPUT FORMATTING + DELIMITERS</li>
+                <li>Consistent pattern? → FEW-SHOT</li>
+                <li>Complex reasoning? → CHAIN-OF-THOUGHT or LEAST-TO-MOST</li>
+                <li>Need boundaries? → CONSTRAINTS + NEGATIVE CONSTRAINTS</li>
+                <li>Multi-step task? → STEP-BY-STEP</li>
+                <li>Critical accuracy? → SELF-CONSISTENCY</li>
+                <li>Improving prompts? → META-PROMPTING</li>
+            </ul>
+        </div>
+
+        <!-- Power Combos -->
+        <div class="card">
+            <h3>Power Combos</h3>
+            <ul>
+                <li>Role + Context + Format</li>
+                <li>Few-Shot + Delimiters</li>
+                <li>Chain-of-Thought + Constraints</li>
+                <li>Role + Negative Constraints</li>
+                <li>Step-by-Step + Self-Consistency</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        Generated from Free AI Prompt Starter Kit — free, offline, no tracking
+    </div>
+</body>
+</html>

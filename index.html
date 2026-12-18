@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free AI Prompt Starter Kit - Curated free AI prompt resources for beginners">
+    <title>Free AI Prompt Starter Kit</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>Free AI Prompt Starter Kit</h1>
+            <p class="tagline">Curated, genuinely free AI prompt resources — no paid courses, no signups</p>
+        </div>
+    </header>
+
+    <nav class="main-nav" aria-label="Main navigation">
+        <div class="container">
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul id="nav-menu" class="nav-menu">
+                <li><a href="#cheatsheets">Cheatsheets</a></li>
+                <li><a href="#templates">Templates</a></li>
+                <li><a href="#guides">Guides</a></li>
+                <li><a href="#local-llm">Local LLM Packs</a></li>
+                <li><a href="#printable">Printable</a></li>
+                <li><a href="#maintenance">Maintenance</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="intro" class="intro-section">
+            <h2>Welcome</h2>
+            <p>This is a curated directory of <strong>verified-free</strong> AI prompt resources. Every resource listed here is free to use, with no paywalls, no email capture, and no "freemium" teasers.</p>
+            <p>Resources are organized by type and skill level. All content works offline — just open the Markdown files directly or serve this folder with any static file server.</p>
+            <div class="quick-links">
+                <a href="#cheatsheets" class="btn btn-primary">Start with Cheatsheets</a>
+                <a href="resources/guides/getting-started.md" class="btn btn-secondary">Beginner Guide</a>
+                <a href="#printable" class="btn btn-secondary">Printable Reference</a>
+            </div>
+        </section>
+
+        <section id="cheatsheets" class="resource-section">
+            <div class="section-header">
+                <h2>Cheatsheets</h2>
+                <p class="section-desc">Quick-reference guides for essential prompting patterns</p>
+            </div>
+            <div class="resource-grid">
+                <article class="resource-card">
+                    <h3><a href="resources/cheatsheets/prompt-engineering-basics.md">Prompt Engineering Basics</a></h3>
+                    <p>Core patterns: role prompting, context framing, output formatting, and common anti-patterns to avoid.</p>
+                    <span class="difficulty beginner">Beginner</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/cheatsheets/few-shot-prompting.md">Few-Shot Prompting</a></h3>
+                    <p>How to use examples effectively: formatting, number of shots, and when to use zero-shot instead.</p>
+                    <span class="difficulty beginner">Beginner</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/cheatsheets/chain-of-thought.md">Chain-of-Thought</a></h3>
+                    <p>Step-by-step reasoning prompts for complex problems: math, logic, code debugging, and planning.</p>
+                    <span class="difficulty intermediate">Intermediate</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/cheatsheets/local-llm-prompting.md">Local-LLM Prompting</a></h3>
+                    <p>Optimizing prompts for smaller local models: shorter context, explicit formatting, and token budgets.</p>
+                    <span class="difficulty intermediate">Intermediate</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="templates" class="resource-section">
+            <div class="section-header">
+                <h2>Templates</h2>
+                <p class="section-desc">Ready-to-use prompt templates for common tasks</p>
+            </div>
+            <div class="resource-grid">
+                <article class="resource-card">
+                    <h3><a href="resources/templates/code-generation.md">Code Generation</a></h3>
+                    <p>Templates for functions, classes, APIs, tests, and full scripts across languages.</p>
+                    <span class="difficulty beginner">Beginner</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/templates/writing-assistance.md">Writing Assistance</a></h3>
+                    <p>Articles, emails, technical docs, creative writing, and editing prompts.</p>
+                    <span class="difficulty beginner">Beginner</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/templates/data-analysis.md">Data Analysis</a></h3>
+                    <p>SQL queries, pandas code, spreadsheet formulas, and visualization prompts.</p>
+                    <span class="difficulty intermediate">Intermediate</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/templates/automation.md">Automation</a></h3>
+                    <p>CLI scripts, Zapier workflows, GitHub Actions, and scheduled task prompts.</p>
+                    <span class="difficulty intermediate">Intermediate</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="guides" class="resource-section">
+            <div class="section-header">
+                <h2>Guides</h2>
+                <p class="section-desc">In-depth tutorials and best practices</p>
+            </div>
+            <div class="resource-grid">
+                <article class="resource-card">
+                    <h3><a href="resources/guides/getting-started.md">Getting Started with AI Prompting</a></h3>
+                    <p>First steps for complete beginners: what prompting is, how to practice, and building your first workflow.</p>
+                    <span class="difficulty beginner">Beginner</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/guides/local-llm-setup.md">Local LLM Setup</a></h3>
+                    <p>Installing and running models on personal hardware: Ollama, LM Studio, and llama.cpp.</p>
+                    <span class="difficulty intermediate">Intermediate</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/guides/prompt-optimization.md">Prompt Optimization</a></h3>
+                    <p>Iterative improvement techniques: A/B testing prompts, measuring quality, and version control for prompts.</p>
+                    <span class="difficulty intermediate">Intermediate</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/guides/evaluating-outputs.md">Evaluating LLM Outputs</a></h3>
+                    <p>How to judge quality and reliability: hallucination detection, consistency checks, and human evaluation.</p>
+                    <span class="difficulty advanced">Advanced</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="local-llm" class="resource-section">
+            <div class="section-header">
+                <h2>Local-LLM Starter Packs</h2>
+                <p class="section-desc">Getting started with local models on your own hardware</p>
+            </div>
+            <div class="resource-grid">
+                <article class="resource-card">
+                    <h3><a href="resources/local-llm-starter-packs/ollama-quickstart.md">Ollama Quickstart</a></h3>
+                    <p>Install, pull models, and run your first local chat in under 5 minutes.</p>
+                    <span class="difficulty beginner">Beginner</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/local-llm-starter-packs/llama-cpp-guide.md">Llama CPP Guide</a></h3>
+                    <p>Compiled local models with llama.cpp: quantization, GPU offloading, and server mode.</p>
+                    <span class="difficulty advanced">Advanced</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="resources/local-llm-starter-packs/hardware-requirements.md">Hardware Requirements</a></h3>
+                    <p>What hardware you need for different model sizes: RAM, VRAM, and CPU considerations.</p>
+                    <span class="difficulty beginner">Beginner</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="printable" class="resource-section">
+            <div class="section-header">
+                <h2>Printable Resources</h2>
+                <p class="section-desc">Offline references you can print and keep at your desk</p>
+            </div>
+            <div class="resource-grid">
+                <article class="resource-card">
+                    <h3><a href="printable/comparison-sheet.html">Prompt Pattern Comparison Sheet</a></h3>
+                    <p>Side-by-side reference of 12 prompting patterns with when to use each. Printable HTML and Markdown.</p>
+                    <span class="difficulty beginner">Beginner</span>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="printable/maintenance-checklist.md">Maintenance Checklist</a></h3>
+                    <p>Monthly checklist to keep your resource library fresh: link verification, content review, and updates.</p>
+                    <span class="difficulty beginner">Beginner</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="maintenance" class="resource-section">
+            <div class="section-header">
+                <h2>Maintenance</h2>
+                <p class="section-desc">Tools and process for keeping resources current</p>
+            </div>
+            <div class="resource-grid">
+                <article class="resource-card">
+                    <h3><a href="maintenance/checklist.md">Maintenance Checklist (Full)</a></h3>
+                    <p>Detailed monthly and quarterly tasks for content auditing, link checking, and community contributions.</p>
+                </article>
+                <article class="resource-card">
+                    <h3><a href="maintenance/link-checker.py">Automated Link Checker</a></h3>
+                    <p>Python script to verify all external links in the resource library. Run monthly via cron or CI.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Asdale Dynamics, LLC. Licensed under MIT.</p>
+            <p><a href="README.md">View on GitHub</a> | <a href="LICENSE">License</a> | <a href="idea.md">Project Idea</a></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance Checklist</title>
+    <style>
+        body { font: 14px system-ui, sans-serif; margin: 0; padding: 2rem; }
+        @media print { body { margin: 0; padding: 0; } }
+        h1 { text-align: center; margin-bottom: 2rem; }
+        .checklist { max-width: 800px; margin: 0 auto; }
+        .section { border: 1px solid #e5e7eb; border-radius: 6px; padding: 1rem; margin-bottom: 1rem; }
+        .section h2 { margin-top: 0; font-size: 1.1rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 0.5rem; }
+        ul { list-style: none; padding-left: 0; }
+        li { padding: 0.5rem 0; border-bottom: 1px solid #f3f4f6; }
+        li:before { content: "☐ "; font-size: 1.2rem; margin-right: 0.5rem; }
+        .date-line { font-size: 0.85rem; color: #6c757d; margin-top: 0.25rem; }
+        .footer { margin-top: 2rem; text-align: center; font-size: 0.75rem; color: #6c757d; }
+    </style>
+</head>
+<body>
+    <h1>Maintenance Checklist</h1>
+
+    <div class="checklist">
+        <div class="section">
+            <h2>Monthly (Run 1st of each month)</h2>
+            <ul>
+                <li>Run automated link checker: <code>python3 maintenance/link-checker.py</code><span class="date-line">Last verified: ___________</span></li>
+                <li>Review any broken links in output</li>
+                <li>Fix or remove dead links</li>
+                <li>Update last_verified date</li>
+                <li>Open 3 random resource files; verify they render correctly</li>
+                <li>Check for outdated information (model versions, tool names)</li>
+                <li>Verify difficulty badges still accurate</li>
+                <li>Check referenced tools (Ollama, LM Studio, llama.cpp) for major version updates</li>
+                <li>Verify model names still exist on Hugging Face</li>
+                <li>Update any changed install commands</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Quarterly (Jan 1, Apr 1, Jul 1, Oct 1)</h2>
+            <ul>
+                <li>Read every .md file in resources/</li>
+                <li>Verify accuracy against current best practices</li>
+                <li>Add new prompting techniques if emerged</li>
+                <li>Remove deprecated patterns</li>
+                <li>Check index.html links match actual files</li>
+                <li>Verify README.md table of contents is current</li>
+                <li>Update version/date in footer</li>
+                <li>Check printable resources still render correctly</li>
+                <li>Review GitHub issues/discussions for resource requests</li>
+                <li>Add requested patterns if validated</li>
+                <li>Run HTML through accessibility checker (axe or WAVE)</li>
+                <li>Verify contrast ratios and keyboard navigation</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Annual (Jan 1)</h2>
+            <ul>
+                <li>Evaluate if structure still serves audience</li>
+                <li>Consider new categories (e.g., agents, RAG, eval frameworks)</li>
+                <li>Update idea.md if scope changed</li>
+                <li>Refresh LICENSE year if needed</li>
+                <li>Check for new free resources to include</li>
+                <li>Verify no paid resources accidentally added</li>
+                <li>Update "Alternatives" in idea.md if landscape shifted</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Emergency Fixes</h2>
+            <ul>
+                <li>Fix immediately (medical inaccuracy, dangerous code)</li>
+                <li>Commit with message: fix: [description] - emergency</li>
+                <li>Update checklist date</li>
+                <li>Document in CHANGELOG.md</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        Free AI Prompt Starter Kit &copy; 2026 Asdale Dynamics, LLC
+    </div>
+</body>
+</html>
