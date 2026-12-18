@@ -150,5 +150,5 @@ python3 maintenance/link-checker.py
 ---
 
 **Build Date:** 2026-12-18
-**Git Commit:** 8b655d7
+**Git Commit:** 94d3dd3
 **Status:** ✅ COMPLETE — All quality gates passed, ready for use
